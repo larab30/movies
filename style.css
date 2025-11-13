@@ -1,0 +1,55 @@
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --font-family: 'Arial', sans-serif;
+    --font-size: 16px;
+    --background-color: #f4f4f4;
+    --text-color: #333;
+}
+* , *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100vh;
+    width: 100vw;
+    font-size: var(--font-size);
+    background-color: #ffff00;
+    color: #333;
+}
+section.d-grid {
+    display: grid;
+    place-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+@media screen and (max-width: 800px) { 
+    body {
+        background: #ffff00;
+    }
+}
+
+#levesdatas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#btnShowPass {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer !important;
+}
+#btnShowPass:hover {
+    color: red;
+
+}
